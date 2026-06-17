@@ -1,0 +1,3 @@
+Data availability statement
+
+The public datasets analysed in this study are available from the Gene Expression Omnibus under the accession numbers reported in Supplementary Table S1. Processed result tables, figure source data and R scripts used to reproduce the analyses are available in this repository. Additional candidate-level evidence tables are provided as Supplementary Tables S1-S4.

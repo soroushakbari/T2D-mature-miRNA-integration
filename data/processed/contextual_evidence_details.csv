@@ -1,0 +1,4 @@
+"evidence_layer","primary_source_rows","supporting_source_rows","script_lines_detected","manuscript_boundary"
+"EV compatibility",3,13,201,"EV-compatible evidence only; do not claim direct EV-cargo validation or cell-source-specific modulation."
+"Independent validation",1,13,428,"Independent validation unavailable if no adequate candidate coverage and disease-label compatibility is confirmed."
+"Metformin context",1,144,476,"Contextual metformin support only; do not claim direct candidate-specific metformin regulation."

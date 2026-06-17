@@ -1,0 +1,6 @@
+"evidence_layer","n_rows","fdr_column","min_fdr","max_fdr","rows_fdr_le_0.05","rows_fdr_le_0.10","rows_fdr_le_0.25"
+"Primary mature-miRNA meta-analysis",1758,"FDR_RE","0.0000000000000000000007607","    1",4,4,4
+"Strict mature-miRNA candidate set",3,"FDR_RE","0.00121","0.01231",3,3,3
+"Primary gene-level mRNA meta-analysis",51171,"FDR_RE","0.00000000003246","    1",666,957,2141
+"Strict gene-level mRNA set",528,"FDR_RE","0.00000000003246","0.04977",528,528,528
+"Broader gene-level mRNA set",1778,"FDR_RE","0.00000000003246","0.4511",528,674,1085

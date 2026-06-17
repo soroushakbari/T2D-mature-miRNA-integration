@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use this repository, please cite the associated manuscript."
+title: "Annotation-refined mature-miRNA and target-transcriptome integration prioritizes candidate microRNAs in human type 2 diabetes"
+authors:
+  - family-names: Akbari-Ardabili
+    given-names: Soroush
+  - family-names: Saadatmand
+    given-names: Ayda
+  - family-names: Aghaali
+    given-names: Mohammad
+  - family-names: Yousefi
+    given-names: Mohammad Hasan
+  - family-names: Hosseinzadeh
+    given-names: Faezeh
+date-released: 2026-06-17
+license: MIT

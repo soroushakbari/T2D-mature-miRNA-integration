@@ -1,0 +1,13 @@
+"scenario_group","mirna_mature_id","n_scenarios","score_min","score_median","score_mean","score_max","score_sd","best_rank","worst_rank","top_rank_frequency"
+"deterministic manuscript scenarios","hsa-miR-1271-5p",7,86,91.6,91.7545714285714,100,4.36651420308171,1,1,1
+"deterministic manuscript scenarios","hsa-let-7e-5p",7,86,91.6,91.7545714285714,100,4.36651420308171,1,1,1
+"deterministic manuscript scenarios","hsa-miR-146b-3p",7,44.85,50.792,52.0488571428571,61.5,5.74760899356046,3,3,0
+"Monte Carlo manuscript-weight perturbation","hsa-miR-1271-5p",3000,70.4095448820363,86.4617230129707,86.0859037878287,95.2904730880901,3.32518655272339,1,1,1
+"Monte Carlo manuscript-weight perturbation","hsa-let-7e-5p",3000,70.4095448820363,86.4617230129707,86.0859037878287,95.2904730880901,3.32518655272339,1,1,1
+"Monte Carlo manuscript-weight perturbation","hsa-miR-146b-3p",3000,32.0193427561921,49.42577623775,49.3889970384181,65.5229682141211,4.67024156642254,3,3,0
+"deterministic rat-translation scenarios","hsa-miR-1271-5p",2,54,59,59,64,7.07106781186548,2,2,0
+"deterministic rat-translation scenarios","hsa-let-7e-5p",2,89,94,94,99,7.07106781186548,1,1,1
+"deterministic rat-translation scenarios","hsa-miR-146b-3p",2,29,31.5,31.5,34,3.53553390593274,3,3,0
+"Monte Carlo rat-translation-weight perturbation","hsa-miR-1271-5p",3000,47.1221656243587,64.0384028083082,63.9348889514104,79.8502864303978,4.97386167731266,2,2,0
+"Monte Carlo rat-translation-weight perturbation","hsa-let-7e-5p",3000,76.9921618808334,89.3997759513277,89.0769465260129,97.1094630269239,3.02762676454762,1,1,1
+"Monte Carlo rat-translation-weight perturbation","hsa-miR-146b-3p",3000,19.444296216094,33.7598268969473,33.9043604937157,52.7765806882706,4.45769674878832,3,3,0

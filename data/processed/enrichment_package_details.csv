@@ -1,0 +1,6 @@
+"package","installed","installed_version","role_in_methods"
+"AnnotationDbi",TRUE,"1.70.0","gene identifier mapping support"
+"org.Hs.eg.db",TRUE,"3.21.0","human gene annotation"
+"clusterProfiler",TRUE,"4.16.0","GO Biological Process and KEGG over-representation analysis support"
+"ReactomePA",TRUE,"1.52.0","Reactome over-representation analysis support"
+"msigdbr",TRUE,"25.1.1","Hallmark gene-set source"

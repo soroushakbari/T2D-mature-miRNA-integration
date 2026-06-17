@@ -1,0 +1,8 @@
+"layer","status","scoring_implication"
+"disease_meta","go_strict_clean_meta_all_candidates","eligible_for_positive_weight"
+"target_network","go_target_network_available","eligible_for_positive_weight_with_target_count_scaling"
+"pathway_axis","go_primary_candidates_pathway_axis_supported_low_input_candidate_not_claimed","candidate-level weight only; low-input candidates receive no independent pathway score"
+"EV","conditional_go_EV_compatible_ExoCarta_supported_no_direct_ADMSC_EV","positive_but_limited_no_direct_ADMSC_EV_validation"
+"validation","not_available_or_not_run","use_zero_or_missing_weight_if_not_run_or_no_go"
+"metformin","contextual_only_no_resolved_metformin_overlay","contextual_low_weight_unless_resolved_DE_overlay_exists"
+"cross_species_rat","NO_GO_FULL_PANEL_SINGLE_CANDIDATE_TRANSFERABLE","candidate_specific_weight; rat_transfer_penalty_for_nontransferable_candidates"

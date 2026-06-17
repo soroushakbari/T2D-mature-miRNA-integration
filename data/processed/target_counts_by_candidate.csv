@@ -1,0 +1,4 @@
+"candidate_miRNA","n_target_pair_rows","n_unique_target_genes","target_evidence_tiers","mRNA_directions_observed","miRNA_directions_observed"
+"hsa-let-7e-5p",409,409,"multi_database; single_or_unspecified","down_in_T2D","up_in_T2D"
+"hsa-miR-1271-5p",135,135,"multi_database; multi_record; single_or_unspecified","down_in_T2D","up_in_T2D"
+"hsa-miR-146b-3p",5,5,"multi_record; single_or_unspecified","down_in_T2D","up_in_T2D"

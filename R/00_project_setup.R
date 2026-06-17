@@ -1,0 +1,10 @@
+library(tidyverse)
+library(here)
+library(fs)
+
+root <- here::here()
+data_dir    <- here::here("data")
+meta_dir    <- here::here("metadata")
+scripts_dir <- here::here("scripts")
+results_dir <- here::here("results")
+docs_dir    <- here::here("docs")

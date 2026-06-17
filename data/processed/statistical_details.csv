@@ -1,0 +1,6 @@
+"evidence_layer","n_rows","effect_estimate_column","standard_error_column","fdr_column","direction_column","study_count_column","min_fdr","median_fdr","max_fdr","limma_detected_in_scripts","meta_model_detected_in_scripts","fdr_adjustment_detected_in_scripts"
+"Primary mature-miRNA meta-analysis",1758,"beta_RE","se_RE","FDR_RE",,"k_studies","0.0000000000000000000007607","0.8192","    1",TRUE,TRUE,TRUE
+"Strict mature-miRNA candidate set",3,"beta_RE","se_RE","FDR_RE",,"k_studies","0.00121","0.004497","0.01231",TRUE,TRUE,TRUE
+"Primary gene-level mRNA meta-analysis",51171,"beta_RE","se_RE","FDR_RE",,"k_studies","0.00000000003246","0.8742","    1",TRUE,TRUE,TRUE
+"Strict gene-level mRNA set",528,"beta_RE","se_RE","FDR_RE",,"k_studies","0.00000000003246","0.008409","0.04977",TRUE,TRUE,TRUE
+"Broader gene-level mRNA set",1778,"beta_RE","se_RE","FDR_RE",,"k_studies","0.00000000003246","0.1685","0.4511",TRUE,TRUE,TRUE
